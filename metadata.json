@@ -1,0 +1,7 @@
+{
+  "name": "Copy of MindTrack AI: Personal Learning Accelerator",
+  "description": "A comprehensive self-learning platform that uses AI to generate personalized roadmaps, quizzes, and automated task management for consistent progress.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
